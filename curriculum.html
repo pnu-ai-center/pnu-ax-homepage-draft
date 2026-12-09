@@ -47,28 +47,25 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .more::after{content:"";width:6px;height:6px;border:solid #fff;border-width:1px 1px 0 0;transform:rotate(45deg)}
 .hcard{position:absolute;right:max(20px,calc((100% - 1140px)/2 + 20px));top:270px;width:425px;padding:30px 40px 30px 44px;background:var(--blue2);border-radius:0 0 0 60px;color:#fff;z-index:2;box-shadow:0 24px 50px rgba(4,20,60,.28)}
 .hcard h2{display:flex;justify-content:space-between;align-items:center;margin:0;font-size:18px;font-weight:500}
-.hcard h2 a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:400;color:#d7e6fb}.hcard h2 a::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:1px 1px 0 0;transform:rotate(45deg)}
-.hcard .tot{display:flex;align-items:baseline;gap:6px;margin:14px 0 18px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.25);font-size:16px}
-.hcard .tot b{font-size:52px;line-height:1;font-weight:700;letter-spacing:-.02em}
+.hcard h2 a{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:400;color:#fff}.hcard h2 a::after{content:"";width:5px;height:5px;border:solid currentColor;border-width:1px 1px 0 0;transform:rotate(45deg)}
+.hcard .tot{margin:14px 0 16px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.35);font-size:16px;line-height:1.6}
 .fld{margin:0;padding:0;list-style:none;display:grid;gap:11px}
-.fld li{display:grid;grid-template-columns:62px minmax(0,1fr) 22px;align-items:center;font-size:14px}
-.fld .fn{color:#d7e6fb}.fld b{text-align:right;font-size:15px}
-.sg{display:flex;gap:4px}.sg a{flex:0 0 min(34px,calc((100% - (var(--n) - 1)*4px)/var(--n)));height:14px;border-radius:2px;background:#fff;transition:background .15s}
-.sg a:hover,.sg a:focus-visible{background:#ffd23f;outline:0}
-.hcard .pnu{margin:22px 0 0;text-align:right;font-size:13px;font-weight:700;line-height:1.4}.hcard .pnu span{display:block;color:#ffd23f}
+.fld li{display:flex;justify-content:space-between;padding-bottom:9px;border-bottom:1px solid rgba(255,255,255,.2);font-size:15px}
+.fld b{font-weight:500}
+.hcard .pnu{margin:18px 0 0;text-align:right;font-size:13px;font-weight:700;line-height:1.4}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* What's New */
 .news{padding:180px 0 90px}.tt{display:flex;align-items:center;gap:90px;margin-bottom:40px}
 .tt h2{position:relative;margin:0;font-size:30px;font-weight:700;color:#222}.tt h2::after{content:"";position:absolute;top:0;right:-11px;width:7px;height:7px;border-radius:50%;background:var(--dot)}
-.tabs{display:flex;gap:34px;margin:0;padding:0;list-style:none;font-size:19px}.tabs a{color:#999}.tabs a[aria-current]{color:var(--blue);font-weight:700}
+.tabs{display:flex;gap:34px;margin:0;padding:0;list-style:none;font-size:19px}.tabs a{color:#6b6b6b}.tabs a[aria-current]{color:var(--blue);font-weight:700}
 .plus{margin-left:auto;width:26px;height:26px;position:relative}.plus::before,.plus::after{content:"";position:absolute;left:0;top:12px;width:26px;height:1px;background:#555}.plus::after{transform:rotate(90deg)}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:42px;list-style:none;margin:0;padding:0}
 .cards a{display:block;height:100%;padding-bottom:22px;border-bottom:1px solid #ccc}
 .tag{display:inline-block;padding:1px 8px;margin-bottom:12px;font-size:12px;color:#fff;background:var(--navy)}
 .cards b{display:block;min-height:3em;font-size:19px;font-weight:500;line-height:1.5;color:#222;margin-bottom:14px}
-.cards a:hover b{color:var(--blue)}.cards p{margin:0;font-size:14px;line-height:1.6;color:#777;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.cards small{display:block;margin-top:14px;font-size:12px;color:#999}
+.cards a:hover b{color:var(--blue)}.cards p{margin:0;font-size:14px;line-height:1.6;color:#6b6b6b;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cards small{display:block;margin-top:14px;font-size:12px;color:#6b6b6b}
 
 /* Quick Link */
 .quick{background:linear-gradient(90deg,#0a2b75,#0c3a94)}.quick .w{display:flex;align-items:center;height:118px}
@@ -78,8 +75,8 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 /* Schedule, News Room */
 .board{background:linear-gradient(rgba(16,22,36,.45),rgba(16,22,36,.45)),#232a36 url(https://cse.pusan.ac.kr/sites/template13/images/main/bg-sec.jpg) 50% 50%/cover;padding:80px 0 70px}
 .board .w{display:grid;grid-template-columns:1fr 1fr;gap:42px}.board .tt{margin-bottom:20px}.board .tt h2{color:#fff;font-size:24px}
-.sch{background:var(--blue2);color:#fff;padding:36px 28px;min-height:212px}.sch p{margin:0;font-size:15px;line-height:1.7;color:#e3eefc}
-.ofc{position:relative;margin-top:0;background:var(--blue2);color:#fff;padding:26px 28px}.ofc small{font-size:14px}.ofc dl{margin:8px 96px 8px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:baseline}.ofc dt{font-size:13px;color:#d7e6fb}.ofc dd{margin:0;font-size:18px;font-weight:700}.ofc span{font-size:13px;color:#d7e6fb}
+.sch{background:var(--blue2);color:#fff;padding:36px 28px;min-height:212px}.sch p{margin:0;font-size:15px;line-height:1.7;color:#fff}
+.ofc{position:relative;margin-top:0;background:var(--blue2);color:#fff;padding:26px 28px}.ofc small{font-size:14px}.ofc dl{margin:8px 96px 8px 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:baseline}.ofc dt{font-size:13px;color:#fff}.ofc dd{margin:0;font-size:18px;font-weight:700}.ofc span{font-size:13px;color:#fff}
 .ofc a{position:absolute;right:20px;top:50%;transform:translateY(-50%);width:76px;height:76px;border-radius:50%;background:var(--green);display:grid;place-content:center;text-align:center;font-size:12px;line-height:1.35}
 .gap{height:40px}
 .room{display:grid;gap:14px;list-style:none;margin:0;padding:0}
@@ -87,7 +84,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .room .ph{position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px 18px;color:#fff;font-size:15px;font-weight:700;line-height:1.3}
 .room .ph.pf{align-items:center;justify-content:center;font-size:22px;letter-spacing:-.01em}
 .room div{padding:20px 20px}.room b{display:block;font-size:16px;font-weight:500;color:#222;margin-bottom:8px}.room a:hover b{color:var(--blue)}
-.room p{margin:0;font-size:13px;line-height:1.6;color:#777;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.room p{margin:0;font-size:13px;line-height:1.6;color:#6b6b6b;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
 /* 하단 링크, 푸터 */
 .links{border-top:1px solid #ddd;border-bottom:1px solid #ddd}.links .w{display:flex;align-items:center;height:66px;gap:20px;overflow:hidden}
@@ -115,7 +112,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .ptit{margin:0;padding:80px 0 70px;text-align:center;color:#212121;font-size:60px;line-height:90px;font-weight:700}
 .cont{max-width:1400px;margin:0 auto;padding:0 20px 120px;font-size:18px;line-height:27px;font-weight:300;color:#666}
 .cont ul,.cont ol{list-style:none;margin:0;padding:0}.cont p{margin:0}.cont table{width:100%;border-collapse:collapse}.cont .objHeading_h2:first-child{margin-top:0}.mt20{margin-top:20px}.mt40{margin-top:40px}
-.empty{padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;color:#999}
+.empty{padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;color:#6b6b6b}
 
 /* 모바일 전체메뉴: 정컴처럼 오른쪽에서 열리는 아코디언 (데스크톱에서는 숨김) */
 .drw{display:none}
@@ -136,13 +133,13 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .dpills{display:grid;grid-template-columns:repeat(3,1fr);font-size:13px;text-align:center}.dpills a{line-height:32px;color:#fff;background:var(--blue)}.dpills a+a{background:#0275ce}.dpills a:last-child{background:var(--green)}
 .dmenu{padding:40px 40px 60px}.dmenu details{border-bottom:1px solid #ddd}.dmenu details:first-child{border-top:1px solid #ddd}
 .dmenu summary{display:flex;justify-content:space-between;align-items:center;padding:15px;font-size:18px;font-weight:300;color:#212121}
-.dmenu summary::after{content:"";width:8px;height:8px;border:solid #999;border-width:1px 1px 0 0;transform:rotate(135deg)}.dmenu details[open] summary::after{transform:rotate(-45deg)}
+.dmenu summary::after{content:"";width:8px;height:8px;border:solid #767676;border-width:1px 1px 0 0;transform:rotate(135deg)}.dmenu details[open] summary::after{transform:rotate(-45deg)}
 .dmenu details[open] summary{color:var(--blue);font-weight:500}
 .dmenu ul{list-style:none;margin:0;padding:14px 30px;background:#f5f5f5}.dmenu ul a{display:block;padding:5px 0;font-size:15px;color:#555}
 .hero{height:auto}.hero .bg{bottom:150px}.hero .w{padding-top:64px;padding-bottom:40px}
 .hero h1{font-size:36px}.hero p.lead{font-size:17px;margin-bottom:26px}.hero .bg{background-position:0 0,62% 50%}
 .hcard{position:relative;top:auto;right:auto;width:auto;margin:0 20px;padding:26px 24px 26px 28px;border-radius:0 0 0 50px}
-.hcard .tot b{font-size:44px}.fld li{grid-template-columns:58px minmax(0,1fr) 20px}
+
 .news{padding:70px 0 60px}.tt{flex-wrap:wrap;gap:14px 24px;margin-bottom:28px}.tt h2{font-size:26px}.tabs{gap:20px;font-size:16px;order:3;width:100%}
 .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;gap:20px;margin:0 -20px;padding:0 20px 6px}.sch{min-height:0}.cards li{flex:0 0 82%;scroll-snap-align:start}
 .quick .w{height:auto;padding:22px 20px}.quick strong{width:86px;height:70px}.quick ul{overflow-x:auto;margin-left:16px}.quick li{flex:0 0 auto;padding:0 16px;white-space:nowrap}
@@ -169,7 +166,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 <h2 class="objHeading_h2">공통 필수 교과목</h2>
 <p>AX캡스톤디자인(AX CAPSTONE DESIGN, 3학점)은 모든 AX융합전공의 전공필수 교과목이며 AX융합학부가 개설합니다.</p>
 <h2 class="objHeading_h2">전공별 이수학점</h2>
-<div class="con-table"><table width="100%"><caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">전공별 이수학점</caption><thead><tr><th scope="col">전공명</th><th scope="col">이수 구분</th></tr></thead><tbody><tr><th scope="row"><a href="humanities.html">인문AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row"><a href="onehealth.html">원헬스AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="management.html">AX경영융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="semiconductor.html">반도체공정AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="humanoid.html">자율제조휴머노이드AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="socialdata.html">소셜데이터분석AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="earth.html">지구환경시스템AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="mathds.html">수리데이터과학AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="lifecare.html">라이프케어AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="biomedical.html">바이오메디컬AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="biods.html">바이오·데이터사이언스AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row"><a href="material.html">소재설계AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="environment.html">환경AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row"><a href="agri.html">농생명AX융합전공</a></th><td>복수전공 42학점, 부전공 21학점</td></tr><tr><th scope="row"><a href="indai.html">산업인공지능융합전공</a></th><td>부전공 21학점, 복수전공 42학점</td></tr><tr><th scope="row"><a href="robotai.html">지능형로봇AI융합전공</a></th><td>부전공 21학점, 복수전공 42학점</td></tr><tr><th scope="row"><a href="smartcity.html">스마트시티전공</a></th><td>부전공 21학점, 복수전공 42~72학점</td></tr></tbody></table></div>
+<div class="con-table"><table width="100%"><caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">전공별 이수학점</caption><thead><tr><th scope="col">전공명</th><th scope="col">이수 구분</th></tr></thead><tbody><tr><th scope="row" style="text-align:left"><a href="humanities.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">인문AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="onehealth.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">원헬스AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="management.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">AX경영융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="semiconductor.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">반도체공정AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="humanoid.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">자율제조휴머노이드AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="socialdata.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">소셜데이터분석AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="earth.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">지구환경시스템AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="mathds.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">수리데이터과학AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="lifecare.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">라이프케어AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="biomedical.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">바이오메디컬AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="biods.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">바이오·데이터사이언스AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="material.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">소재설계AX융합전공</a></th><td>복수전공 36학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="environment.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">환경AX융합전공</a></th><td>부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="agri.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">농생명AX융합전공</a></th><td>복수전공 42학점, 부전공 21학점</td></tr><tr><th scope="row" style="text-align:left"><a href="indai.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">산업인공지능융합전공</a></th><td>부전공 21학점, 복수전공 42학점</td></tr><tr><th scope="row" style="text-align:left"><a href="robotai.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">지능형로봇AI융합전공</a></th><td>부전공 21학점, 복수전공 42학점</td></tr><tr><th scope="row" style="text-align:left"><a href="smartcity.html" style="color:#0c2c67;text-decoration:underline;text-underline-offset:3px">스마트시티전공</a></th><td>부전공 21학점, 복수전공 42~72학점</td></tr></tbody></table></div>
 <p class="con-notice icon2 mt20">전공명을 누르면 그 전공 페이지에서 세부 필수요건과 교육과정표(이수체계도 포함)를 볼 수 있습니다. 메뉴의 AX융합전공에서도 들어갈 수 있습니다.</p>
 </div></main>
 <div class="links"><div class="w"><span class="ctl" aria-hidden="true">‹ ॥ ›</span><ul><li><a href="https://www.pusan.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN212" target="_blank" rel="noopener">캠퍼스맵</a></li><li><a href="https://go.pusan.ac.kr/" target="_blank" rel="noopener">입학안내</a></li><li><a href="https://lib.pusan.ac.kr/" target="_blank" rel="noopener">도서관</a></li><li><a href="https://pnu.certpia.com/" target="_blank" rel="noopener">인터넷증명발급</a></li><li><a href="https://job.pusan.ac.kr/" target="_blank" rel="noopener">취업전략과</a></li><li><a href="https://plato.pusan.ac.kr/" target="_blank" rel="noopener">스마트교육플랫폼 PLATO</a></li><li><a href="https://onestop.pusan.ac.kr/" target="_blank" rel="noopener">학생지원시스템</a></li><li><a href="https://my.pusan.ac.kr/" target="_blank" rel="noopener">학생역량지원시스템</a></li><li><a href="https://dorm.pusan.ac.kr/" target="_blank" rel="noopener">대학생활원</a></li><li><a href="http://webmail.pusan.ac.kr" target="_blank" rel="noopener">웹메일</a></li><li><a href="https://lei.pusan.ac.kr/" target="_blank" rel="noopener">언어교육원</a></li><li><a href="https://international.pusan.ac.kr/" target="_blank" rel="noopener">국제처</a></li><li><a href="https://miri-sisul.pusan.ac.kr/ht_ml/main/main.php" target="_blank" rel="noopener">미리 미리 서비스</a></li><li><a href="https://www.pusan.ac.kr/news/Main.do" target="_blank" rel="noopener">부산대소식</a></li><li><a href="https://pnucounsel.pusan.ac.kr/" target="_blank" rel="noopener">효원상담원</a></li><li><a href="https://equality.pusan.ac.kr/" target="_blank" rel="noopener">인권센터</a></li><li><a href="https://fund.pusan.ac.kr/" target="_blank" rel="noopener">발전기금</a></li><li><a href="https://www.pusan.ac.kr/kor/CMS/Haksailjung/view.do?mCode=MN076" target="_blank" rel="noopener">학사일정</a></li></ul></div></div>
