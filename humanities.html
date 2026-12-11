@@ -116,7 +116,9 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .cont :is(p,li,td,th,dd,dt,.num_cont,.g_txt){line-height:1.75}
 .cont :is(p,.li_style,.con-notice,.con-table,.num_list_02,.greetingWrap_4){margin:0 0 24px}
 .cont .li_style li+li{margin-top:8px}
-.cont .num_list_02{margin-top:40px}.cont .num_list_02 .list_wrap ul li .num_cont{margin-top:16px}  /* 동그라미 위는 템플릿 그대로(40px), 동그라미 아래만 35px에서 16px로 (w_guide 선택자보다 구체적으로) */
+/* 단계 안내: 번호 동그라미를 단계 제목과 같은 줄에 둠 (동그라미만 따로 한 줄을 차지하면 읽다가 끊겨서). 동그라미 위 간격은 템플릿 그대로(40px) */
+.cont .num_list_02{margin-top:40px}.cont .num_list_02 .list_wrap ul li .num_cont{margin-top:0}
+.cont .num_list_02 .list_wrap ul li .strong{display:flex;align-items:center;gap:12px;margin:0 0 10px}.cont .num_list_02 .list_wrap ul li .strong .num{flex:none;margin:0}
 .cont .objHeading_h2{margin:64px 0 24px;line-height:1.35}.cont .objHeading_h3{margin:40px 0 16px;line-height:1.4}
 .empty{padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;color:#6b6b6b}
 
