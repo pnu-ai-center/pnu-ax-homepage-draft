@@ -112,6 +112,12 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 .ptit{margin:0;padding:80px 0 70px;text-align:center;color:#212121;font-size:60px;line-height:90px;font-weight:700}
 .cont{max-width:1400px;margin:0 auto;padding:0 20px 120px;font-size:18px;line-height:27px;font-weight:300;color:#666}
 .cont ul,.cont ol{list-style:none;margin:0;padding:0}.cont p{margin:0}.cont table{width:100%;border-collapse:collapse}.cont .objHeading_h2:first-child{margin-top:0}.mt20{margin-top:20px}.mt40{margin-top:40px}
+/* 본문 리듬: 글 줄 간격은 1.75 하나로, 문단 목록 안내 표 단계 사이는 24px 하나로, 목록 항목 사이는 8px */
+.cont :is(p,li,td,th,dd,dt,.num_cont,.g_txt){line-height:1.75}
+.cont :is(p,.li_style,.con-notice,.con-table,.num_list_02,.greetingWrap_4){margin:0 0 24px}
+.cont .li_style li+li{margin-top:8px}
+.cont .num_list_02 .num_cont{margin-top:14px}.cont .num_list_02 .strong{margin:0 0 8px;line-height:1.4}  /* 번호 동그라미와 단계 제목이 붙어 보이게 */
+.cont .objHeading_h2{margin:64px 0 24px;line-height:1.35}.cont .objHeading_h3{margin:40px 0 16px;line-height:1.4}
 .empty{padding:60px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;color:#6b6b6b}
 
 /* 모바일 전체메뉴: 정컴처럼 오른쪽에서 열리는 아코디언 (데스크톱에서는 숨김) */
